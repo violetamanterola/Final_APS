@@ -1,0 +1,4 @@
+Condición,MAE [bpm],RMSE [bpm],Error máximo [bpm],Ventanas error > 10 bpm [%]
+caminando,4.93,10.26,40.42,9.97
+corriendo,2.45,5.34,20.13,3.76
+sentado,1.05,1.38,5.04,0.0

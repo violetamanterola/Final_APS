@@ -1,0 +1,16 @@
+Sujeto,Condición,MAE [bpm],RMSE [bpm],Error máximo [bpm],Ventanas error > 10 bpm [%]
+1,sentado,0.96,1.39,7.9,0.0
+1,caminando,0.86,1.5,10.89,1.03
+1,corriendo,5.36,12.54,43.76,12.37
+3,sentado,1.16,1.47,4.53,0.0
+3,caminando,0.93,1.33,5.01,0.0
+3,corriendo,1.19,1.56,5.05,0.0
+5,sentado,1.2,1.62,5.32,0.0
+5,caminando,1.32,1.74,5.48,0.0
+5,corriendo,3.75,10.01,42.34,6.42
+7,sentado,1.02,1.28,4.59,0.0
+7,caminando,10.22,24.35,87.75,14.43
+7,corriendo,1.15,1.53,6.27,0.0
+10,sentado,0.92,1.15,2.84,0.0
+10,caminando,11.3,22.42,92.98,34.38
+10,corriendo,0.81,1.05,3.22,0.0

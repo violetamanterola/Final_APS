@@ -1,0 +1,4 @@
+Condición,MAE simple [bpm],MAE tracking [bpm],Mejora MAE [%],RMSE simple [bpm],RMSE tracking [bpm],Mejora RMSE [%]
+caminando,4.93,2.37,24.19,10.27,3.66,27.96
+corriendo,2.45,1.29,25.44,5.34,2.26,27.88
+sentado,1.05,1.05,0.0,1.38,1.38,0.0

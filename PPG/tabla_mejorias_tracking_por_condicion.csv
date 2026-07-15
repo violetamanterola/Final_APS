@@ -1,0 +1,4 @@
+Condición,Mejora MAE [%],Mejora RMSE [%],Mejora ventanas >10 [p.p.]
+caminando,24.19,27.96,3.72
+corriendo,25.44,27.88,3.14
+sentado,0.0,0.0,0.0
